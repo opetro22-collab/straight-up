@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E1B22">
+<meta name="description" content="12 тижнів вправ для рівної постави">
+<title>Straight Up</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main id="main"><noscript>Увімкни JavaScript, щоб програма працювала.</noscript></main>
+<nav id="nav" aria-label="Розділи" hidden>
+  <button data-act="tab:today"><svg viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2.5"/><path d="M12 9.5V21M7 11h10"/></svg>Сьогодні</button>
+  <button data-act="tab:plan"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10.5h16M8.5 3v4M15.5 3v4"/></svg>План</button>
+  <button data-act="tab:progress"><svg viewBox="0 0 24 24"><path d="M4 20h16M7 16v-3M12 16V9M17 16V4"/></svg>Прогрес</button>
+  <button data-act="tab:more"><svg viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.5"/><circle cx="8" cy="17" r="2.5"/></svg>Ще</button>
+</nav>
+<dialog id="sheet" class="sheet"></dialog>
+<dialog id="player"></dialog>
+<dialog id="pain" class="sheet"></dialog>
+<div id="toast" popover="manual" role="status"></div>
+</body>
+</html>
