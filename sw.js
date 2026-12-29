@@ -1,7 +1,7 @@
 // Робота без інтернету й нагадування про пропуск. VERSION оновлює tools/version.mjs.
 import { keyOf, missedReminder } from "./logic.js";
 
-const VERSION = "c315f79cb5";
+const VERSION = "d2173f4a32";
 const FILES = ["app.js","badge-96.png","charts.js","data.js","figures.js","icon-192.png","icon-512.png","icon-maskable-512.png","index.html","logic.js","manifest.webmanifest","player.js","store.js","style.css"];
 const CACHE = `su-${VERSION}`;
 
